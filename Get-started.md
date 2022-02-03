@@ -3,7 +3,6 @@ First things first, you'll have to create an SFML project :
 - [SFML Tutorials](https://www.sfml-dev.org/tutorials/2.5/)
 
 After you're done with setting your project up, download or clone this project and add the source code where you want in your project.
-Don't forget to add the files in your project.
 SFGL must be compiled with the norm C++17.
 In Visual Studio, you may have to set the character set of your project to MBCS (Multibyte character set).
 
